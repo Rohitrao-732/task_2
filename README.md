@@ -1,4 +1,4 @@
-# SQL_Asset2
+# task_2
 💻 Tasks Performed: : Data Insertion and Handling Nulls
 
 🎯 Objective: Practice inserting, updating, and deleting data.
